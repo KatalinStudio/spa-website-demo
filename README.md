@@ -26,3 +26,26 @@ Designed and built the full spa website demo using WordPress and Elementor.
 - Elementor  
 - Canva (for visuals)  
 - HTML/CSS (styling adjustments)
+
+## Screenshots
+
+# Homepage
+![Homepage](Screenshot-1.jpg)
+
+# Services
+![Services](Screenshot-2.jpg)
+
+# Offer Section
+![Offer](Screenshot-3.jpg)
+
+# About Section
+![About](Screenshot-4.jpg)
+
+# Additional Section
+![Additional](Screenshot-5.jpg)
+
+# Footer
+![Footer](Screenshot-6.jpg)
+
+# Mobile View / Extra
+![Extra](Screenshot-7.jpg)
